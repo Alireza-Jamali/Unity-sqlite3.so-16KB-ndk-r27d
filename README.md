@@ -59,3 +59,4 @@ LOAD           0x119f98 0x0000000000125f98 0x0000000000125f98 0x003188 0x003738 
 ```
 
 If the **Align** column shows `0x4000`, the library is aligned to **16 KB (16384 bytes)** and is compatible with Android devices that require 16 KB memory pages.
+The Attached Release to this repository is verified the same way and ready to use.
