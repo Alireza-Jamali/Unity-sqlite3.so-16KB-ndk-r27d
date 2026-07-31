@@ -22,20 +22,20 @@ android-ndk-r27d/
 Run the following commands from the `bin` directory:
 
 ```bash
-aarch64-linux-android28-clang -DNDEBUG -O2 -fPIC -shared -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -o libsqlite3-arm64.so sqlite3.c
+aarch64-linux-android28-clang -DNDEBUG -O2 -fPIC -shared -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -o libsqlite3.so sqlite3.c
 
-armv7a-linux-androideabi28-clang -DNDEBUG -O2 -fPIC -shared -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -o libsqlite3-armv7.so sqlite3.c
+armv7a-linux-androideabi28-clang -DNDEBUG -O2 -fPIC -shared -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -o libsqlite3.so sqlite3.c
 
-x86_64-linux-android28-clang -DNDEBUG -O2 -fPIC -shared -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -o libsqlite3-x86_64.so sqlite3.c
+x86_64-linux-android28-clang -DNDEBUG -O2 -fPIC -shared -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 -o libsqlite3.so sqlite3.c
 ```
 
 This produces three shared libraries:
 
-- `libsqlite3-arm64.so`
-- `libsqlite3-armv7.so`
-- `libsqlite3-x86_64.so`
+- `libsqlite3.so`
+- `libsqlite3.so`
+- `libsqlite3.so`
 
-Place the generated libraries into:
+Naming is important, name is expected to be "libsqlite3.so", Place the generated libraries into:
 
 ```text
 Assets/Plugins/Android/
